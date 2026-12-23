@@ -96,3 +96,9 @@ objetivo é criar artefatos que auxiliem na implementação do software, infraes
 - Critérios de aceitação.
 - Cenários de testes.
 - Exemplos de implementações de referência
+
+### Estrutura de diretórios
+
+Quero uma recomendação de estrutura de diretórios para a skill, considerando que ela deve ser modular e organizada,
+permitindo fácil manutenção e evolução. A estrutura deve refletir as fases do SDLC e as funcionalidades da skill,
+garantindo que cada fase tenha seus próprios diretórios e arquivos relevantes.
