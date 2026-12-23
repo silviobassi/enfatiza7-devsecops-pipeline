@@ -1,0 +1,21 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+
+# Local IDE and generated files
+.idea/
+.git/
+node_modules/
+__pycache__/
+.venv/
+dist/
+build/
+coverage/
+*.log
