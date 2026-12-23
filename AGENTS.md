@@ -22,7 +22,11 @@ Use `git diff --check` to check whitespace in a Git checkout and `git diff` to r
 
 Create or update `README.md` whenever the project skill is created, maintained, or updated. Keep installation, capabilities, and invocation instructions aligned with the current skill.
 
-Write new skill documentation in English by default. Portuguese is also permitted when explicitly requested. Use Markdown headings, short paragraphs, and descriptive filenames such as `base-prompt.md`. Keep generated artifacts within 200 lines; move supporting detail into linked documents when needed. Preserve existing requirements and avoid duplicating guidance across files.
+Write new skill documentation in English by default. Portuguese is also permitted when explicitly requested. Use Markdown headings, short paragraphs, and descriptive filenames such as `base-prompt.md`. Preserve existing requirements and avoid duplicating guidance across files.
+
+## Document Length and On-Demand Loading
+
+Keep each document at or below 200 lines. When more content is needed, create supporting documents and link them from the parent document. State when each supporting document should be loaded so agents read it only when relevant.
 
 ## Validation
 
